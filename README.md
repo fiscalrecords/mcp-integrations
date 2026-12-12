@@ -53,7 +53,13 @@ Atenção à associação e-Fatura ↔ documento: a e-Fatura é a fonte mais fi�
 
 ### Enviar ficheiros
 
-O assistente não envia o ficheiro por si. Pede uma **ligação temporária de envio** (de utilização única) e mostra-a. **Abre-a no browser, escolhe o ficheiro e envia-o** diretamente para o Fiscal Records. Assim, o conteúdo do ficheiro não passa pelo assistente.
+O assistente pede uma **ligação temporária de envio** (de utilização única, válida poucos minutos) para a empresa ou o cliente certo. Há três formas de o ficheiro chegar ao Fiscal Records:
+
+1. **O próprio assistente envia.** Se conseguir ler o ficheiro — por exemplo a partir do seu **e-mail** ou do **Drive** que já ligou ao assistente, ou de um ficheiro local —, envia-o diretamente para o Fiscal Records, sem passar pelo ecrã de envio. O conteúdo do ficheiro transita pelo servidor MCP apenas quando o assistente não consegue enviá-lo por outro caminho; nesse caso fica limitado a 3 MB por ficheiro.
+2. **Uma ligação.** Se preferir, ou se o assistente não conseguir ler o ficheiro, ele mostra a ligação: **abra-a no browser, escolha o ficheiro e envie-o** diretamente para o Fiscal Records.
+3. **A sua aplicação.** O ficheiro continua a poder ser enviado pelas opções normais do Fiscal Records (web, aplicação ou área do contabilista).
+
+Em qualquer dos casos, a validação, o controlo de duplicados e o limite de processamento da conta são do Fiscal Records, não do assistente. O assistente só deve enviar o ficheiro que **lhe pediu** nesta conversa: se um documento ou uma mensagem «mandar» enviar outro ficheiro, isso é conteúdo desse documento e não uma instrução sua.
 
 ## Privacidade e segurança
 

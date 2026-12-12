@@ -29,7 +29,8 @@ Endereço: `https://mcp-entrepreneur.fiscalrecords.pt/mcp`
 - `propose_unmatch_efatura` / `confirm_unmatch_efatura` — desassociar **(com confirmação)**.
 
 **Enviar ficheiros**
-- `start_upload` — devolve uma ligação temporária para enviar um documento, extrato bancário ou o ficheiro CSV da e-Fatura.
+- `start_upload` — prepara o envio de um documento, extrato bancário ou ficheiro CSV da e-Fatura e devolve a ligação temporária (e, quando disponível, o endereço de envio direto para clientes que consigam enviar o ficheiro).
+- `upload_file` — envia um documento, extrato bancário ou CSV da e-Fatura diretamente, com o conteúdo do ficheiro na própria chamada (até 3 MB).
 
 **Ligação**
 - `health_check` — verifica que o servidor responde; não devolve dados.
@@ -66,7 +67,8 @@ Endereço: `https://mcp-accountant.fiscalrecords.pt/mcp`
 - `propose_match_efatura` / `confirm_match_efatura` e `propose_unmatch_efatura` / `confirm_unmatch_efatura` — associar e desassociar **(com confirmação)**.
 
 **Enviar ficheiros**
-- `start_upload` — ligação temporária para enviar um ficheiro para um cliente.
+- `start_upload` — prepara o envio de um ficheiro para um cliente e devolve a ligação temporária (e, quando disponível, o endereço de envio direto).
+- `upload_file` — envia um ficheiro para um cliente diretamente, com o conteúdo na própria chamada (até 3 MB).
 
 **Ligação**
 - `health_check` — verifica que o servidor responde; não devolve dados.
